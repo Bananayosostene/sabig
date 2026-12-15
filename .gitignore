@@ -1,0 +1,5 @@
+# Only share the gap-analysis document; keep all other SABIG files private
+*
+!.gitignore
+!README.md
+!SOFTWARE REQUIREMENTS - GAP + IDEAS ANALYSIS.md
